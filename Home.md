@@ -3,10 +3,10 @@ Welcome to the We Vote, a project of We Vote Education (501(c)(3)), We Vote USA 
 Are you here for CodeForGoodWeek? (July 28, 2017 - August 4th) Here is how you can get started:
 1. Learn more about We Vote here: [https://wevote.us/more/vision](https://wevote.us/more/vision)
 2. Browse the ways we need help (please look at CodeForGoodWeek labels first):
-ReactJS web application [issues here](https://github.com/wevote/WebApp/issues).
-ReactNative iOS/Adndroid [issues here](https://github.com/wevote/WeVoteReactNative/issues).
+* ReactJS web application [issues here](https://github.com/wevote/WebApp/issues).
+* ReactNative iOS/Adndroid [issues here](https://github.com/wevote/WeVoteReactNative/issues).
 3. If you find an issue you would like to work on, please email Dale.McGrew@WeVote.US so you can be added to our Slack.
 4. Follow the installation instructions:
-ReactJS Web application: [https://github.com/wevote/WebApp](https://github.com/wevote/WebApp)
-ReactNative: [https://github.com/wevote/WeVoteReactNative](https://github.com/wevote/WeVoteReactNative).
+* ReactJS Web application: [https://github.com/wevote/WebApp](https://github.com/wevote/WebApp)
+* ReactNative: [https://github.com/wevote/WeVoteReactNative](https://github.com/wevote/WeVoteReactNative).
 5. Announce the issue you are taking on the #code-for-good-week Slack channel.
