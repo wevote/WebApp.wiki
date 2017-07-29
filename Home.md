@@ -7,5 +7,6 @@ Are you here for CodeForGoodWeek? (July 28, 2017 - August 4th) Here is how you c
 * ReactNative iOS/Adndroid [issues here](https://github.com/wevote/WeVoteReactNative/issues).
 3. If you find an issue you would like to work on, please email Dale.McGrew@WeVote.US so you can be added to our Slack channel.
 4. Follow the installation instructions:
-ReactJS Web application here.
-ReactNative native apps here.
+ReactJS Web application: [https://github.com/wevote/WebApp](https://github.com/wevote/WebApp)
+ReactNative: [https://github.com/wevote/WeVoteReactNative](https://github.com/wevote/WeVoteReactNative).
+5. Announce the issue you are taking on the #code-for-good-week Slack channel.
